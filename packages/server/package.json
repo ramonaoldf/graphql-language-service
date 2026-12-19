@@ -37,7 +37,7 @@
     "@divyenduz/graphql-language-service-utils": "^1.2.6",
     "babylon": "^6.17.4",
     "fb-watchman": "^2.0.0",
-    "glob": "^7.1.2",
+    "glob": "^14.0.6",
     "graphql-config": "2.1.0",
     "nullthrows": "^1.0.0",
     "vscode-jsonrpc": "^3.3.0",
